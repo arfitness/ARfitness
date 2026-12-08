@@ -346,6 +346,120 @@ nav{padding:0 20px;}
 .services-header{flex-direction:column;align-items:flex-start;}
 .cta-banner{padding:60px 20px;}
 }
+/* ---------- Online Coaching section ---------- */
+.online{background:#111;}
+.online-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:72px;align-items:center;}
+.online-copy,.online-demo{min-width:0;}
+.online-active-text{display:none;font-size:14px;color:var(--text-light);line-height:1.6;margin-top:14px;min-height:44px;}
+.online-intro{margin-top:20px;font-size:15px;color:var(--text-light);line-height:1.8;max-width:500px;}
+.online-features{display:flex;flex-direction:column;gap:2px;margin-top:32px;}
+.online-feature{display:flex;gap:18px;align-items:flex-start;text-align:left;width:100%;background:transparent;border:none;border-left:3px solid rgba(255,255,255,.08);color:var(--white);padding:14px 18px;cursor:pointer;font-family:inherit;transition:background .2s,border-color .2s;}
+.online-feature:hover{background:rgba(255,255,255,.03);}
+.online-feature.active{background:#181818;border-left-color:var(--accent);}
+.online-feature:focus-visible,.ps-tabs button:focus-visible,.phone-arrow:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.of-num{font-family:'Orbitron',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;color:var(--text-mid);padding-top:4px;}
+.online-feature.active .of-num{color:var(--accent);}
+.of-body{display:flex;flex-direction:column;gap:4px;}
+.of-title{font-family:'Barlow Condensed',sans-serif;font-size:19px;font-weight:700;letter-spacing:1px;text-transform:uppercase;}
+.of-text{font-size:13.5px;color:var(--text-mid);line-height:1.6;max-height:0;overflow:hidden;opacity:0;transition:max-height .3s,opacity .3s;}
+.online-feature.active .of-text{max-height:80px;opacity:1;color:var(--text-light);}
+.online-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px;}
+.online-demo{display:flex;flex-direction:column;align-items:center;}
+.phone{position:relative;width:310px;height:640px;border-radius:52px;background:#050505;padding:12px;box-shadow:0 0 0 2px #2a2a2a,0 0 0 9px #141414,0 0 0 10px #2a2a2a,0 40px 80px rgba(0,0,0,.6),0 0 120px rgba(232,81,10,.12);}
+.phone-island{position:absolute;top:22px;left:50%;transform:translateX(-50%);width:96px;height:28px;border-radius:20px;background:#000;z-index:3;}
+.phone-screen{position:relative;height:100%;border-radius:40px;overflow:hidden;background:#0e0e0e;color:#fff;font-family:'Barlow',sans-serif;}
+.ps-top{display:flex;justify-content:space-between;align-items:center;padding:60px 22px 6px;}
+.ps-brand{font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:2px;font-weight:700;}
+.ps-brand b{color:var(--accent);font-weight:700;margin-left:2px;}
+.ps-avatar{width:30px;height:30px;border-radius:50%;background:#222;border:1px solid #333;font-size:8px;font-weight:700;letter-spacing:.5px;display:flex;align-items:center;justify-content:center;color:#bbb;}
+.ps-view{position:absolute;top:100px;left:0;right:0;bottom:70px;padding:8px 22px 0;opacity:0;transform:translateX(24px);transition:opacity .35s,transform .35s;pointer-events:none;overflow:hidden;}
+.ps-view.active{opacity:1;transform:none;pointer-events:auto;}
+.ps-kicker{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);}
+.ps-h{font-family:'Barlow Condensed',sans-serif;font-size:27px;font-weight:900;text-transform:uppercase;line-height:1.05;margin:2px 0 10px;}
+.ps-meta{display:flex;gap:6px;margin-bottom:10px;}
+.ps-meta span{font-size:10.5px;font-weight:600;color:#ccc;background:#1c1c1c;padding:4px 9px;border-radius:20px;}
+.ps-list{list-style:none;display:flex;flex-direction:column;gap:6px;}
+.ps-list li{display:flex;align-items:center;gap:10px;background:#171717;border-radius:12px;padding:6px 10px;}
+.ps-thumb{width:30px;height:30px;border-radius:8px;background:#262626;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.ps-thumb svg{width:14px;height:14px;fill:var(--accent);}
+.ps-li-main{display:flex;flex-direction:column;flex:1;min-width:0;}
+.ps-li-main b{font-size:13px;font-weight:600;}
+.ps-li-main small{font-size:10.5px;color:#999;}
+.ps-check{width:18px;height:18px;border-radius:50%;border:2px solid #3a3a3a;flex-shrink:0;position:relative;}
+.ps-check.done{background:var(--accent);border-color:var(--accent);}
+.ps-check.done::after{content:"";position:absolute;left:5px;top:2px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);}
+.ps-btn{margin-top:10px;background:var(--accent);color:#fff;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:14px;padding:11px;border-radius:12px;}
+.ps-ring-row{display:flex;justify-content:center;margin:4px 0 14px;}
+.ps-ring{--p:70;width:132px;height:132px;border-radius:50%;background:conic-gradient(var(--accent) calc(var(--p)*1%),#262626 0);display:flex;align-items:center;justify-content:center;}
+.ps-ring span{width:108px;height:108px;border-radius:50%;background:#0e0e0e;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+.ps-ring b{font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:700;line-height:1;}
+.ps-ring small{font-size:10px;color:#999;margin-top:2px;}
+.ps-macro{display:grid;grid-template-columns:54px 1fr 64px;align-items:center;gap:8px;font-size:11px;color:#ccc;margin-bottom:8px;}
+.ps-macro span:last-child{text-align:right;color:#999;}
+.ps-bar{height:6px;background:#262626;border-radius:6px;overflow:hidden;}
+.ps-bar i{display:block;height:100%;background:var(--accent);border-radius:6px;}
+.ps-sub{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#888;margin:14px 0 8px;}
+.ps-habits{list-style:none;display:flex;flex-direction:column;gap:7px;}
+.ps-habits li{display:flex;align-items:center;gap:10px;font-size:12.5px;background:#171717;padding:8px 10px;border-radius:10px;color:#ccc;}
+.ps-habits li.done{color:#fff;}
+.ps-field{display:flex;justify-content:space-between;align-items:center;background:#171717;border-radius:10px;padding:9px 12px;margin-bottom:7px;font-size:12px;color:#bbb;}
+.ps-field b{color:#fff;font-weight:600;}
+.ps-dots{display:flex;gap:4px;}
+.ps-dots i{width:9px;height:9px;border-radius:50%;background:#333;}
+.ps-dots i.on{background:var(--accent);}
+.ps-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 9px;}
+.ps-photos span{height:52px;border-radius:10px;border:1.5px dashed #3a3a3a;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px;font-size:9.5px;color:#888;}
+.ps-note{background:#1b1410;border:1px solid rgba(232,81,10,.35);border-radius:12px;padding:9px 12px;font-size:11.5px;line-height:1.45;color:#ddd;}
+.ps-note b{display:block;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin-bottom:2px;}
+.ps-chat{display:flex;flex-direction:column;gap:8px;margin-top:4px;}
+.msg{max-width:82%;font-size:12px;line-height:1.45;padding:9px 12px;border-radius:16px;}
+.msg.me{align-self:flex-end;background:var(--accent);color:#fff;border-bottom-right-radius:4px;}
+.msg.coach{align-self:flex-start;background:#1f1f1f;color:#e5e5e5;border-bottom-left-radius:4px;}
+.ps-input{position:absolute;left:18px;right:18px;bottom:8px;display:flex;align-items:center;justify-content:space-between;background:#1a1a1a;border-radius:20px;padding:9px 9px 9px 14px;font-size:11.5px;color:#777;}
+.ps-input i{width:22px;height:22px;border-radius:50%;background:var(--accent);}
+.ps-chart{display:flex;align-items:flex-end;gap:5px;height:120px;padding:10px;background:#171717;border-radius:12px;}
+.ps-chart i{flex:1;background:linear-gradient(to top,rgba(232,81,10,.5),var(--accent));border-radius:3px 3px 0 0;}
+.ps-chart-label{font-size:10.5px;color:#888;margin:6px 0 12px;}
+.ps-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px;}
+.ps-stats div{background:#171717;border-radius:10px;padding:9px 4px;text-align:center;}
+.ps-stats b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:24px;font-weight:700;line-height:1;}
+.ps-stats small{font-size:9.5px;color:#999;letter-spacing:.5px;}
+.ps-tabs{position:absolute;left:0;right:0;bottom:0;height:70px;display:flex;justify-content:space-around;align-items:flex-start;padding-top:10px;background:#0a0a0a;border-top:1px solid #1c1c1c;}
+.ps-tabs button{width:44px;height:44px;border:none;background:transparent;border-radius:12px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+.ps-tabs svg{width:22px;height:22px;fill:none;stroke:#777;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s;}
+.ps-tabs button.active svg{stroke:var(--accent);}
+.ps-tabs button.active{background:rgba(232,81,10,.1);}
+.phone-nav{display:flex;align-items:center;gap:18px;margin-top:26px;}
+.phone-arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;font-size:18px;cursor:pointer;transition:all .2s;}
+.phone-arrow:hover{border-color:var(--accent);color:var(--accent);}
+.phone-hint{font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--text-mid);}
+.phone-caption{font-size:12px;color:var(--text-mid);margin-top:12px;}
+@media(max-width:960px){
+.online-inner{grid-template-columns:minmax(0,1fr);gap:48px;}
+.online-demo{order:2;}
+}
+@media(max-width:768px){
+.online-features{flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:6px;scrollbar-width:none;}
+.online-features::-webkit-scrollbar{display:none;}
+.online-feature{flex:0 0 auto;width:auto;border-left:none;border-bottom:2px solid rgba(255,255,255,.1);padding:10px 14px;}
+.online-feature.active{border-bottom-color:var(--accent);}
+.of-num,.of-text{display:none;}
+.of-title{font-size:15px;white-space:nowrap;}
+.online-active-text{display:block;}
+.phone{width:300px;height:640px;}
+}
+.ps-notif{position:absolute;top:58px;left:10px;right:10px;z-index:5;display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:20px;background:rgba(38,38,38,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.08);box-shadow:0 10px 30px rgba(0,0,0,.55);color:#fff;text-decoration:none;transform:translateY(-140%);opacity:0;transition:transform .55s cubic-bezier(.2,.9,.3,1.2),opacity .35s;pointer-events:none;}
+.ps-notif.show{transform:none;opacity:1;pointer-events:auto;}
+.ps-notif:hover{background:rgba(48,48,48,.95);}
+.ps-notif:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.ps-notif-icon{width:38px;height:38px;border-radius:10px;background:#000;border:1px solid #2a2a2a;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.ps-notif-icon img{width:28px;height:auto;display:block;}
+.ps-notif-body{display:flex;flex-direction:column;min-width:0;flex:1;}
+.ps-notif-top{display:flex;justify-content:space-between;align-items:center;font-size:9.5px;letter-spacing:1px;color:#aaa;}
+.ps-notif-top b{font-weight:700;color:#ccc;}
+.ps-notif-title{font-size:12.5px;font-weight:700;line-height:1.3;margin-top:2px;}
+.ps-notif-text{font-size:11px;color:#bbb;line-height:1.3;}
+@media(prefers-reduced-motion:reduce){.ps-notif{transition:opacity .3s;transform:none;}}
 </style>
 </head>
 <body>
@@ -355,6 +469,7 @@ nav{padding:0 20px;}
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#trainers">Trainers</a></li>
+    <li><a href="#online">Online</a></li>
     <li><a href="#packages">Packages</a></li>
     <li><a href="#locations">Locations</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -437,6 +552,135 @@ nav{padding:0 20px;}
           <a href="#contact" class="trainer-cta">Book with Ekko</a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="online" id="online">
+  <div class="online-inner">
+    <div class="online-copy">
+      <div class="section-eyebrow">Online Coaching</div>
+      <h2 class="section-title">Your Coach.<br/><em>In Your Pocket.</em></h2>
+      <p class="online-intro">Train with us from anywhere. Your program, nutrition, check-ins and coach all live in one app, so you always know exactly what to do next. Tap through the phone to see what online clients get.</p>
+      <div class="online-features" role="tablist" aria-label="What online clients get">
+        <button type="button" class="online-feature active" role="tab" aria-selected="true" data-screen="0">
+          <span class="of-num">01</span><span class="of-body"><span class="of-title">Custom Programming</span><span class="of-text">Workouts built for your body, goals and equipment, with demo videos for every exercise.</span></span>
+        </button>
+        <button type="button" class="online-feature" role="tab" aria-selected="false" data-screen="1">
+          <span class="of-num">02</span><span class="of-body"><span class="of-title">Nutrition &amp; Accountability</span><span class="of-text">Daily protein and calorie targets, plus the habits that make progress stick.</span></span>
+        </button>
+        <button type="button" class="online-feature" role="tab" aria-selected="false" data-screen="2">
+          <span class="of-num">03</span><span class="of-body"><span class="of-title">Weekly Check-Ins</span><span class="of-text">Send your numbers, photos and how the week felt. Your coach adjusts your plan.</span></span>
+        </button>
+        <button type="button" class="online-feature" role="tab" aria-selected="false" data-screen="3">
+          <span class="of-num">04</span><span class="of-body"><span class="of-title">24/7 Coach Support</span><span class="of-text">Message your coach any time with questions, form videos or a quick win.</span></span>
+        </button>
+        <button type="button" class="online-feature" role="tab" aria-selected="false" data-screen="4">
+          <span class="of-num">05</span><span class="of-body"><span class="of-title">Progress Tracking</span><span class="of-text">See your strength, body and consistency improve week by week.</span></span>
+        </button>
+      </div>
+      <p class="online-active-text" aria-live="polite"></p>
+      <div class="online-actions">
+        <a href="#contact" class="btn-primary" data-inquire="Online coaching" data-type="Online Coaching">Start Online Coaching</a>
+        <a href="#packages" class="btn-ghost" data-show-plan="planOnline">See Online Packages</a>
+      </div>
+    </div>
+
+    <div class="online-demo">
+      <div class="phone" aria-label="Example of the AR Fitness client app">
+        <div class="phone-island" aria-hidden="true"></div>
+        <div class="phone-screen">
+          <a href="#contact" class="ps-notif" data-inquire="Online coaching consult call" data-type="Online Coaching" aria-label="Book your complimentary consult call today">
+            <span class="ps-notif-icon" aria-hidden="true"><img src="images/logo-sm.png" alt=""/></span>
+            <span class="ps-notif-body"><span class="ps-notif-top"><b>AR FITNESS</b><small>now</small></span><span class="ps-notif-title">Book your complimentary consult call today</span><span class="ps-notif-text">Tap to grab a spot with your coach.</span></span>
+          </a>
+          <div class="ps-top"><span class="ps-brand">AR<b>FITNESS</b></span><span class="ps-avatar" aria-hidden="true">YOU</span></div>
+
+          <div class="ps-view active" data-view="0" role="tabpanel" aria-label="Workout screen">
+            <div class="ps-kicker">Week 3 · Day 2</div>
+            <div class="ps-h">Lower Body Strength</div>
+            <div class="ps-meta"><span>45 min</span><span>5 exercises</span><span>Gym</span></div>
+            <ul class="ps-list">
+              <li><span class="ps-thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ps-li-main"><b>Back Squat</b><small>4 × 6 · rest 2 min</small></span><span class="ps-check done" aria-label="Done"></span></li>
+              <li><span class="ps-thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ps-li-main"><b>Romanian Deadlift</b><small>3 × 8 · rest 90 s</small></span><span class="ps-check done" aria-label="Done"></span></li>
+              <li><span class="ps-thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ps-li-main"><b>Walking Lunge</b><small>3 × 10 each leg</small></span><span class="ps-check" aria-label="To do"></span></li>
+              <li><span class="ps-thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ps-li-main"><b>Hip Thrust</b><small>3 × 12</small></span><span class="ps-check" aria-label="To do"></span></li>
+              <li><span class="ps-thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="ps-li-main"><b>Core Finisher</b><small>3 rounds</small></span><span class="ps-check" aria-label="To do"></span></li>
+            </ul>
+            <div class="ps-btn">Continue Workout</div>
+          </div>
+
+          <div class="ps-view" data-view="1" role="tabpanel" aria-label="Nutrition screen">
+            <div class="ps-kicker">Today</div>
+            <div class="ps-h">Nutrition</div>
+            <div class="ps-ring-row">
+              <div class="ps-ring" style="--p:72"><span><b>1,620</b><small>of 2,250 cal</small></span></div>
+            </div>
+            <div class="ps-macro"><span>Protein</span><span class="ps-bar"><i style="width:80%"></i></span><span>128/160g</span></div>
+            <div class="ps-macro"><span>Carbs</span><span class="ps-bar"><i style="width:62%"></i></span><span>140/225g</span></div>
+            <div class="ps-macro"><span>Fats</span><span class="ps-bar"><i style="width:70%"></i></span><span>49/70g</span></div>
+            <div class="ps-sub">Daily habits</div>
+            <ul class="ps-habits">
+              <li class="done"><span class="ps-check done" aria-hidden="true"></span>3L of water</li>
+              <li class="done"><span class="ps-check done" aria-hidden="true"></span>8,000 steps</li>
+              <li><span class="ps-check" aria-hidden="true"></span>7+ hours of sleep</li>
+            </ul>
+          </div>
+
+          <div class="ps-view" data-view="2" role="tabpanel" aria-label="Weekly check-in screen">
+            <div class="ps-kicker">Sunday</div>
+            <div class="ps-h">Weekly Check-In</div>
+            <div class="ps-field"><span>Bodyweight</span><b>Your number</b></div>
+            <div class="ps-field"><span>Energy this week</span><span class="ps-dots" aria-label="4 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
+            <div class="ps-field"><span>Sleep quality</span><span class="ps-dots" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+            <div class="ps-field"><span>Workouts done</span><b>4 / 4</b></div>
+            <div class="ps-photos" aria-hidden="true"><span>Front</span><span>Side</span><span>Back</span></div>
+            <div class="ps-note"><b>Coach feedback</b>Great week. We'll add a set to your squats and keep protein where it is.</div>
+            <div class="ps-btn">Submit Check-In</div>
+          </div>
+
+          <div class="ps-view" data-view="3" role="tabpanel" aria-label="Coach messages screen">
+            <div class="ps-kicker">Messages</div>
+            <div class="ps-h">Your Coach</div>
+            <div class="ps-chat">
+              <div class="msg me">Is my squat depth okay? Sent you a video 🎥</div>
+              <div class="msg coach">Looks strong! Brace a little harder before you go down and you're perfect.</div>
+              <div class="msg me">Travelling next week and only have dumbbells</div>
+              <div class="msg coach">No problem. I've swapped your program to a dumbbell version for the week 💪</div>
+            </div>
+            <div class="ps-input" aria-hidden="true"><span>Message your coach…</span><i></i></div>
+          </div>
+
+          <div class="ps-view" data-view="4" role="tabpanel" aria-label="Progress screen">
+            <div class="ps-kicker">Last 12 weeks</div>
+            <div class="ps-h">Your Progress</div>
+            <div class="ps-chart" aria-hidden="true">
+              <i style="height:28%"></i><i style="height:34%"></i><i style="height:33%"></i><i style="height:42%"></i><i style="height:47%"></i><i style="height:50%"></i><i style="height:56%"></i><i style="height:60%"></i><i style="height:66%"></i><i style="height:70%"></i><i style="height:78%"></i><i style="height:86%"></i>
+            </div>
+            <div class="ps-chart-label">Squat strength over time</div>
+            <div class="ps-stats">
+              <div><b>46</b><small>Workouts</small></div>
+              <div><b>12</b><small>Check-ins</small></div>
+              <div><b>9</b><small>Week streak</small></div>
+            </div>
+            <div class="ps-note"><b>New personal best</b>Back squat · 4 × 6</div>
+          </div>
+
+          <div class="ps-tabs" role="tablist" aria-label="App screens">
+            <button type="button" class="active" data-screen="0" aria-label="Workout"><svg viewBox="0 0 24 24"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></button>
+            <button type="button" data-screen="1" aria-label="Nutrition"><svg viewBox="0 0 24 24"><path d="M12 21c-4 0-7-3-7-8 0-4 3-6 5-6 1 0 1.5.5 2 .5S13 7 14 7c2 0 5 2 5 6 0 5-3 8-7 8zM12 7c0-2 1-4 3-4"/></svg></button>
+            <button type="button" data-screen="2" aria-label="Check-in"><svg viewBox="0 0 24 24"><path d="M9 4h6M8 4H6v17h12V4h-2M9 12l2 2 4-4"/></svg></button>
+            <button type="button" data-screen="3" aria-label="Messages"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></button>
+            <button type="button" data-screen="4" aria-label="Progress"><svg viewBox="0 0 24 24"><path d="M4 19h16M7 15l4-4 3 3 5-6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="phone-nav">
+        <button type="button" class="phone-arrow" data-step="-1" aria-label="Previous screen">&#8592;</button>
+        <span class="phone-hint">Tap the phone to explore</span>
+        <button type="button" class="phone-arrow" data-step="1" aria-label="Next screen">&#8594;</button>
+      </div>
+      <p class="phone-caption">Sample client view. Your plan is built around you.</p>
     </div>
   </div>
 </section>
@@ -776,6 +1020,32 @@ nav{padding:0 20px;}
     if(m){var line="I'm interested in: "+a.dataset.inquire+".";m.value=m.value.replace(/^I'm interested in: [^\n]*\.\n*/,'');m.value=line+(m.value?"\n"+m.value:"\n");}
     var h=f.querySelector('input[name=package_interest]');if(!h){h=document.createElement('input');h.type='hidden';h.name='package_interest';f.appendChild(h);}h.value=a.dataset.inquire;
   });
+})();
+</script>
+<script>
+(function(){
+  var sec=document.getElementById('online');if(!sec)return;
+  var feats=sec.querySelectorAll('.online-feature'),tabs=sec.querySelectorAll('.ps-tabs button'),views=sec.querySelectorAll('.ps-view'),mtext=sec.querySelector('.online-active-text'),cur=0,n=views.length;
+  function go(i){
+    cur=(i+n)%n;
+    [].forEach.call(views,function(v,k){v.classList.toggle('active',k===cur);});
+    [].forEach.call(tabs,function(t,k){var on=k===cur;t.classList.toggle('active',on);t.setAttribute('aria-selected',on);});
+    [].forEach.call(feats,function(f,k){var on=k===cur;f.classList.toggle('active',on);f.setAttribute('aria-selected',on);});
+    if(mtext){mtext.textContent=feats[cur].querySelector('.of-text').textContent;}
+    var a=feats[cur];if(a&&window.innerWidth<=768&&a.parentNode.scrollTo){a.parentNode.scrollTo({left:a.offsetLeft-a.parentNode.offsetLeft-8,behavior:'smooth'});}
+  }
+  [].forEach.call(feats,function(f){f.addEventListener('click',function(){go(+f.dataset.screen);});});
+  [].forEach.call(tabs,function(t){t.addEventListener('click',function(){go(+t.dataset.screen);});});
+  [].forEach.call(sec.querySelectorAll('.phone-arrow'),function(b){b.addEventListener('click',function(){go(cur+(+b.dataset.step));});});
+  var scr=sec.querySelector('.phone-screen'),sx=null;
+  scr.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+  scr.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null;});
+  scr.addEventListener('click',function(e){if(e.target.closest('.ps-tabs')||e.target.closest('.ps-notif'))return;go(cur+1);});
+  var notif=sec.querySelector('.ps-notif'),shown=false;
+  function pop(){if(shown||!notif)return;shown=true;setTimeout(function(){notif.classList.add('show');},1200);}
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){pop();io.disconnect();}});},{threshold:.35});io.observe(sec.querySelector('.phone'));}else{pop();}
+  [].forEach.call(document.querySelectorAll('[data-show-plan]'),function(a){a.addEventListener('click',function(){var t=document.querySelector('.pricing-switch button[data-target="'+a.dataset.showPlan+'"]');if(t)t.click();});});
+  go(0);
 })();
 </script>
 </body>
